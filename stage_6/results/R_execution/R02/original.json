@@ -1,0 +1,1 @@
+{"base":{"center":[0,0],"radius":"1/6","type":"circle"},"depth":3,"operation":"recursive_min","schema_version":1,"transforms":[{"direction":"forward","id":"a","orthogonal":[[1,0],[0,1]],"scale":"1/4","translation":["24/85","9/17"]},{"direction":"forward","id":"b","orthogonal":[["161/289","-240/289"],["-240/289","-161/289"]],"scale":"1/4","translation":["-24/85","-9/17"]}]}

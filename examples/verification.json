@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "platform": "Linux",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "studio_pytest": {
+    "passed": 4,
+    "failed": 0
+  },
+  "square_ui": {
+    "status": "optimized",
+    "production_release": true,
+    "points": 147456,
+    "max_abs": 2.220446049250313e-16,
+    "outside_atol": 0,
+    "mask_difference": 0,
+    "baseline_glsl": true,
+    "folded_glsl": true,
+    "certificate": true,
+    "browser_errors": 0,
+    "browser_transport": "actual HTML/JS with loopback HTTP bridge"
+  },
+  "square_cli": {
+    "status": "optimized",
+    "production_release": true,
+    "primary_reason": null,
+    "cost_estimate": {
+      "raw_maps": 2,
+      "unique_maps": 2,
+      "depth": 2,
+      "reflections": 1,
+      "base": 88,
+      "naive": 406,
+      "folded": 128,
+      "scale_mode": "per_level"
+    },
+    "guarantees": [
+      "FOLDABLE",
+      "EQUIVALENT_TO_SOURCE",
+      "FIELD_MATCH_CERTIFIED"
+    ]
+  }
+}

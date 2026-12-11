@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "operation": "recursive_min",
+  "depth": 0,
+  "base": {
+    "type": "union",
+    "children": [
+      {
+        "type": "triangle",
+        "vertices": [
+          [
+            0,
+            1
+          ],
+          [
+            {
+              "neg": {
+                "div": [
+                  {
+                    "sqrt": 3
+                  },
+                  2
+                ]
+              }
+            },
+            "-1/2"
+          ],
+          [
+            {
+              "div": [
+                {
+                  "sqrt": 3
+                },
+                2
+              ]
+            },
+            "-1/2"
+          ]
+        ]
+      },
+      {
+        "type": "triangle",
+        "vertices": [
+          [
+            0,
+            -1
+          ],
+          [
+            {
+              "div": [
+                {
+                  "sqrt": 3
+                },
+                2
+              ]
+            },
+            "1/2"
+          ],
+          [
+            {
+              "neg": {
+                "div": [
+                  {
+                    "sqrt": 3
+                  },
+                  2
+                ]
+              }
+            },
+            "1/2"
+          ]
+        ]
+      }
+    ]
+  },
+  "transforms": [
+    {
+      "id": "0",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": 0
+            },
+            3
+          ]
+        },
+        "2/3"
+      ]
+    },
+    {
+      "id": "1",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": 0
+            },
+            3
+          ]
+        },
+        "-2/3"
+      ]
+    },
+    {
+      "id": "2",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": {
+                "sqrt": 3
+              }
+            },
+            3
+          ]
+        },
+        "-1/3"
+      ]
+    },
+    {
+      "id": "3",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": {
+                "neg": {
+                  "sqrt": 3
+                }
+              }
+            },
+            3
+          ]
+        },
+        "-1/3"
+      ]
+    },
+    {
+      "id": "4",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": {
+                "neg": {
+                  "sqrt": 3
+                }
+              }
+            },
+            3
+          ]
+        },
+        "1/3"
+      ]
+    },
+    {
+      "id": "5",
+      "direction": "forward",
+      "scale": "1/3",
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        {
+          "div": [
+            {
+              "neg": {
+                "sqrt": 3
+              }
+            },
+            3
+          ]
+        },
+        "1/3"
+      ]
+    }
+  ]
+}

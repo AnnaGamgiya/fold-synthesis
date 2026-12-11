@@ -1,0 +1,311 @@
+{
+  "schema": "stage3_source_v1",
+  "op": "prefix_recursive_min",
+  "depth": 3,
+  "seed": {
+    "op": "min",
+    "children": [
+      {
+        "op": "max",
+        "children": [
+          {
+            "op": "halfplane",
+            "normal": [
+              0,
+              -1
+            ],
+            "offset": "1/2"
+          },
+          {
+            "op": "halfplane",
+            "normal": [
+              {
+                "div": [
+                  {
+                    "sqrt": 3
+                  },
+                  2
+                ]
+              },
+              "1/2"
+            ],
+            "offset": "1/2"
+          },
+          {
+            "op": "halfplane",
+            "normal": [
+              {
+                "neg": {
+                  "div": [
+                    {
+                      "sqrt": 3
+                    },
+                    2
+                  ]
+                }
+              },
+              "1/2"
+            ],
+            "offset": "1/2"
+          },
+          {
+            "op": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 1
+          }
+        ]
+      },
+      {
+        "op": "orthogonal_pullback",
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "child": {
+          "op": "max",
+          "children": [
+            {
+              "op": "halfplane",
+              "normal": [
+                0,
+                -1
+              ],
+              "offset": "1/2"
+            },
+            {
+              "op": "halfplane",
+              "normal": [
+                {
+                  "div": [
+                    {
+                      "sqrt": 3
+                    },
+                    2
+                  ]
+                },
+                "1/2"
+              ],
+              "offset": "1/2"
+            },
+            {
+              "op": "halfplane",
+              "normal": [
+                {
+                  "neg": {
+                    "div": [
+                      {
+                        "sqrt": 3
+                      },
+                      2
+                    ]
+                  }
+                },
+                "1/2"
+              ],
+              "offset": "1/2"
+            },
+            {
+              "op": "circle",
+              "center": [
+                0,
+                0
+              ],
+              "radius": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "layer_zero": {
+    "op": "max",
+    "children": [
+      {
+        "op": "halfplane",
+        "normal": [
+          0,
+          -1
+        ],
+        "offset": "1/2"
+      },
+      {
+        "op": "halfplane",
+        "normal": [
+          {
+            "div": [
+              {
+                "sqrt": 3
+              },
+              2
+            ]
+          },
+          "1/2"
+        ],
+        "offset": "1/2"
+      },
+      {
+        "op": "halfplane",
+        "normal": [
+          {
+            "neg": {
+              "div": [
+                {
+                  "sqrt": 3
+                },
+                2
+              ]
+            }
+          },
+          "1/2"
+        ],
+        "offset": "1/2"
+      },
+      {
+        "op": "circle",
+        "center": [
+          0,
+          0
+        ],
+        "radius": 1
+      }
+    ]
+  },
+  "maps": [
+    {
+      "id": "0",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "1",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "2",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        {
+          "sqrt": 3
+        },
+        -1
+      ]
+    },
+    {
+      "id": "3",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        {
+          "neg": {
+            "sqrt": 3
+          }
+        },
+        -1
+      ]
+    },
+    {
+      "id": "4",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        {
+          "neg": {
+            "sqrt": 3
+          }
+        },
+        -1
+      ]
+    },
+    {
+      "id": "5",
+      "direction": "inverse",
+      "scale": 3,
+      "orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        {
+          "sqrt": 3
+        },
+        -1
+      ]
+    }
+  ],
+  "output_scale": 2
+}
